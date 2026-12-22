@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.output/
+.nitro/
+.tanstack/
+.vercel/
+*.log
+.env
+.env.*
+!.env.example
+
+# Grok builder runtime files
+.grok/preview.*
+.grok/og-pending
+.node_modules.lock
+.project_id
+screenshots/
+artifacts/
