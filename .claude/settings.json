@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Amey-Thakur/AI-SKILLS"
+      }
+    }
+  }
+}
